@@ -10,4 +10,4 @@ Clarification: the docs say `Note: To open a pull request in a public repository
 
 That is wrong or misleading. In *your* fork, select `create pull request` and you will see an option to create a PR from your fork to the parent (`burstable-ai`) repository.
 
-The **BDFL** (presently danx0r) or a deputized `burstable-ai` maintainer will review your PR and either accept it, or add comments for your reflection.
+The **BDFL** (presently danx0r) or a deputized __Burstable AI__ maintainer will review your PR and either accept it, or add comments for your reflection.
