@@ -16,10 +16,12 @@ The **BDFL** (presently danx0r) or a deputized __Burstable AI__ maintainer will 
 
 `burst` is developed as a Pypi (pip) installable Python module. We strongly recommend that you install and develop `burst` in a virual environment, using `virtualenv`. [how to set up a Python virtual environment](https://realpython.com/python-virtual-environments-a-primer/)
 
-To develop rather than just use `burst`, install it from your github fork using the following command. Replace `githubuser` with your github user name:
+To develop and test your version of `burst`, install it from your github fork using the following command. Replace `githubuser` with your github user name:
 
     pip install -e git+ssh://git@github.com/githubuser/burst#egg=burst
 
 This should create a `src/burst/` directory in the virtualenv folder that you have activated. You can edit code, git commit, pull and push from here and the `burst` command will reflect your changes.
+
+We recommend the use of issue-related branches for pull requests. For instance, if you are implementing a feature outlined in issue #23, create a branch in your forked environment called `issue_23`. Once you have implemented & tested your branch, push it to your repo, and select _Create pull request_ under `pull requests`; select `base:main` on the left of the arrow, and `head repository: `yourgithub/issue_23` on the right-hand side. If you see _Ready to merge_, create the PR.
 
 
