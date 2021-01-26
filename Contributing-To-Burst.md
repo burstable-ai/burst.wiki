@@ -11,3 +11,15 @@ Clarification: the docs say `Note: To open a pull request in a public repository
 That is wrong or misleading. In *your* fork, select `create pull request` and you will see an option to create a PR from your fork/branch to the parent (`burstable-ai`) repository. PR's should always target the `main` branch of the parent.
 
 The **BDFL** (presently danx0r) or a deputized __Burstable AI__ maintainer will review your PR and either accept it, or add comments for your reflection.
+
+## Setting up a development environment
+
+`burst` is developed as a Pypi (pip) installable Python module. We strongly recommend that you install and develop `burst` in a virual environment, using `virtualenv`. [how to set up a Python virtual environment](https://realpython.com/python-virtual-environments-a-primer/)
+
+To develop rather than just use `burst`, install it from your github fork using the following command. Replace `githubuser` with your github user name:
+
+    pip install -e git+ssh://git@github.com/githubuser/burst#egg=burst
+
+This should create a `src/burst/` directory in the virtualenv folder that you have activated. You can edit code, git commit, pull and push from here and the `burst` command will reflect your changes.
+
+
