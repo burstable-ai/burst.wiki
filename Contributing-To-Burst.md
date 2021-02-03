@@ -20,7 +20,7 @@ To develop and test your version of `burst`, install it from your github fork us
 
     pip3 install -e git+ssh://git@github.com/githubuser/burst#egg=burstable
 
-This should create a `src/burst/` directory in the virtualenv folder that you have activated. You can edit code, git commit, pull and push from here and the `burst` command will reflect your changes.
+This should create a `src/burstable/` directory in the virtualenv folder that you have activated. You can edit code, git commit, pull and push from here and the `burst` command will reflect your changes.
 
 We recommend the use of issue-related branches for pull requests. For instance, if you are implementing a feature outlined in `issue #23`, create a branch in your forked environment called `issue_23`. Once you have implemented & tested your branch, push it to your repo, and select _Create pull request_ under `pull requests`; select `base:main` on the left of the arrow, and `head repository: `yourgithub/issue_23` on the right-hand side. If you see _Ready to merge_, create the PR.
 
