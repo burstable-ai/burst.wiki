@@ -18,7 +18,7 @@ The **BDFL** (presently danx0r) or a deputized __Burstable AI__ maintainer will 
 
 To develop and test your version of `burst`, install it from your github fork using the following command. Replace `githubuser` with your github user name:
 
-    pip3 install -e git+ssh://git@github.com/githubuser/burst#egg=burst
+    pip3 install -e git+ssh://git@github.com/githubuser/burst#egg=burstable
 
 This should create a `src/burst/` directory in the virtualenv folder that you have activated. You can edit code, git commit, pull and push from here and the `burst` command will reflect your changes.
 
