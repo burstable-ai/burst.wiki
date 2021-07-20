@@ -22,9 +22,9 @@ To develop and test your version of `burst`, install it from your github fork us
 
 This should create a `src/burstable/` directory in the virtualenv folder that you have activated. You can edit code, git commit, pull and push from here and the `burst` command will reflect your changes.
 
-We recommend the use of issue-related branches for pull requests. For instance, if you are implementing a feature outlined in `issue #23`, create a branch in your forked environment called `issue_23`. Once you have implemented & tested your branch, push it to your repo, and select _Create pull request_ under `pull requests` then select: 
+We recommend the use of issue-related branches for pull requests. For instance, if you are implementing a feature outlined in `issue #23`, create a branch in your forked environment called `issue_23`.The branch should derive from `dev`. Once you have implemented & tested your branch, push it to your repo, and select _Create pull request_ under `pull requests` then select: 
 
-    base repository:burstable-ai/burst base:main
+    base repository:burstable-ai/burst base:dev
 
 on the left of the arrow, and 
 
@@ -34,14 +34,15 @@ on the right-hand side. If you see _Ready to merge_, create the PR.
 
 ## Synchronizing your fork
 
-To keep your fork up-to-date with the main `burstable-ai` repository, add an upstream origin:
+To keep your fork up-to-date with the `burstable-ai` repository, add an upstream origin:
 
     git remote add upstream https://github.com/burstable-ai/burst
 
-Then, when you want to catch up with the upstream repository, first make sure you are on the main branch:
+Then, when you want to catch up with the upstream repository, first make sure you are on the dev branch:
 
-    git checkout main
+    git fetch
+    git checkout dev
 
 Then pull from the upstream repo:
 
-    git pull upstream main
+    git pull upstream dev
