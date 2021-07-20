@@ -8,7 +8,7 @@ and especially here: [PR from fork](https://docs.github.com/en/github/collaborat
 
 Clarification: the docs say `Note: To open a pull request in a public repository, you must have write access to the head or the source branch`
 
-What this means is: in *your* fork, select `create pull request` and you should see an option to create a PR from your fork/branch to the upstream (`burstable-ai`) repository. You may have to manually select `compare across forks` and select your local branch.  PR's should always target the `main` branch of the upstream repo.
+What this means is: in *your* fork, select `create pull request` and you should see an option to create a PR from your fork/branch to the upstream (`burstable-ai`) repository. You may have to manually select `compare across forks` and select your local branch.  PR's should always target the `dev` branch of the upstream repo -- we prefer for `main` to track the latest versioned stable release.
 
 The **BDFL** (presently danx0r) or a deputized __Burstable AI__ maintainer will review your PR and either accept it, or add comments for your reflection.
 
