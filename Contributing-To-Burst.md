@@ -19,8 +19,12 @@ The **BDFL** (presently danx0r) or a deputized __Burstable AI__ maintainer will 
 To develop and test your version of `burst`, clone your github fork using the following command. Replace `githubuser` with your github user name:
 
     git clone git@github.com:githubuser/burst
+    git checkout dev
     
-Next, set up a virtual environment so the installation is sandboxed (see links above).
+Next, set up a virtual environment so the installation is sandboxed:
+
+    virtualenv venv -p python
+    . ./venv/bin/activate
 
 Now, install `burst` into your virtual environment:
 
